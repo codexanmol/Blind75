@@ -10,7 +10,7 @@ int maxArea(vector<int> height) {
     while (left < right) {
         int width = right - left;
         int area = min(height[left], height[right]) * width;
-
+        
         best = max(best, area);
 
         if (height[left] < height[right]) {
@@ -24,7 +24,7 @@ int maxArea(vector<int> height) {
 }
 
 int main() {
-    vector<int> height = {1, 2, 1};
+    vector<int> height = {1, 8, 6, 2, 5, 4, 8, 3, 7};
 
     cout << maxArea(height);
 
